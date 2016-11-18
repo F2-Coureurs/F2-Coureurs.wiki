@@ -35,3 +35,4 @@ Sometimes more explanation is needed. This can be described in the body of the c
 * [Git log command](https://www.atlassian.com/git/tutorials/git-log/summary)
 * [Git cheat sheet](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 * [Git stash](https://www.atlassian.com/git/tutorials/git-stash)
+* [Undoing changes](https://www.atlassian.com/git/tutorials/undoing-changes/git-checkout)
