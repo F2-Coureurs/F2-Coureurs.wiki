@@ -1,6 +1,3 @@
-Please first read all git related stuff in the git wiki page ([https://github.com/F2-Coureurs/F2-Coureurs/wiki/Git](https://github.com/F2-Coureurs/F2-Coureurs/wiki/Git)).
-
-
 ## Making changes
 1. Create a feature branch in which to place your changes.
 2. Make your changes to the new branch.
@@ -8,6 +5,8 @@ Please first read all git related stuff in the git wiki page ([https://github.co
 4. Push your changes to a branch in your fork of the repository.
 5. Submit a pull request to the repository in the F2 Coureurs organization.
 6. Ask someone to merge your pull request. Best way is to send a link of the pull request in Slack GitHub channel.
+
+This process is explained in more detail [here](http://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/). After the pull request is created, don't forget to update the Trello board.
 
 **Note:** never push directly to upstream master
 
