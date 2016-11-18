@@ -10,22 +10,15 @@ Please first read all git related stuff in the git wiki page ([https://github.co
 5. Open a pull request from the new branch to the original repo (Upstream)
 6. Clean up after your pull request is merged.
 
+**Note:** never push directly to upstream master
+
 ### General remarks
 * Keep your commits small
 
 ### Commit message format
-````
-[TASK ID] Make the example in CONTRIBUTING imperative and concrete
+Commit messages should follow the guidelines explained [here](http://chris.beams.io/posts/git-commit/).
 
-    Without this patch applied the example commit message in the CONTRIBUTING
-    document is not a concrete example.  This is a problem because the
-    contributor is left to imagine what the commit message should look like
-    based on a description rather than an example.  This patch fixes the
-    problem by making the example concrete and imperative.
+Example: `[TASK ID] Create overview for the available drivers`.
+Sometimes more explanation is needed. This can be described in the body of the commit message.
 
-    The first line is a real life imperative statement with a ticket number
-    from our issue tracker.  The body describes the behavior without the patch,
-    why this is a problem, and how the patch fixes the problem when applied.
-````
 
-**Note:** never push directly to upstream master
