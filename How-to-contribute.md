@@ -29,6 +29,7 @@ Sometimes more explanation is needed. This can be described in the body of the c
 * [About pull requests](https://help.github.com/articles/about-pull-requests/)
 * [About collaborative development models](https://help.github.com/articles/about-collaborative-development-models/)
 * [GitHub Help](https://help.github.com/)
+* [What is version control](https://www.atlassian.com/git/tutorials/what-is-version-control)
 
 ## Git commands
 * [Git log command](https://www.atlassian.com/git/tutorials/git-log/summary)
