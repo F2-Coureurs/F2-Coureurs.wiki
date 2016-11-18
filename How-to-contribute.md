@@ -9,7 +9,7 @@
 5. Submit a pull request to the repository in the F2 Coureurs organization.
 6. Ask someone to merge your pull request. Best way is to send a link of the pull request in the Slack GitHub channel.
 
-This process is explained in more detail [here](http://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/). After the pull request is created, don't forget to update the Trello board.
+This process is explained in more detail [here](http://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/) and [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). After the pull request is created, don't forget to update the Trello board.
 
 **Note:** never push directly to upstream master
 
