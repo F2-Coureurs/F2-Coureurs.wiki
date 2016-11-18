@@ -4,7 +4,7 @@
 3. Commit the changes to the branch. Make sure that the commit message is in the correct format. See below
 4. Push your changes to a branch in your fork of the repository.
 5. Submit a pull request to the repository in the F2 Coureurs organization.
-6. Ask someone to merge your pull request. Best way is to send a link of the pull request in Slack GitHub channel.
+6. Ask someone to merge your pull request. Best way is to send a link of the pull request in the Slack GitHub channel.
 
 This process is explained in more detail [here](http://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/). After the pull request is created, don't forget to update the Trello board.
 
