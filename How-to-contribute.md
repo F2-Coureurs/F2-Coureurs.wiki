@@ -6,9 +6,9 @@ Please first read all git related stuff in the git wiki page ([https://github.co
 1. Create a feature branch in which to place your changes.
 2. Make your changes to the new branch.
 3. Commit the changes to the branch. Make sure that the commit message is in the correct format. See below
-4. Push the branch to GitHub (Origin).
-5. Open a pull request from the new branch to the original repo (Upstream)
-6. Clean up after your pull request is merged.
+4. Push your changes to a branch in your fork of the repository.
+5. Submit a pull request to the repository in the F2 Coureurs organization.
+6. Ask someone to merge your pull request. Best way is to send a link of the pull request in Slack GitHub channel.
 
 **Note:** never push directly to upstream master
 
