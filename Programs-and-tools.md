@@ -2,3 +2,4 @@
 * [IntelliJ](https://www.jetbrains.com/student/)
 * [Slack](https://f2coureurs.slack.com/)
 * [Git](https://git-scm.com/)
+* [Google Drive](https://drive.google.com/open?id=1Uzg7fUR-bZ_gWzoFq5Z8UmXbH9fj6YfKVcL3FqMoUqs)
