@@ -1,5 +1,3 @@
-Trello: [https://trello.com/f2coureurs](https://trello.com/f2coureurs)
-
-Intellij: [https://www.jetbrains.com/student/](https://www.jetbrains.com/student/)
-
-Slack: https://f2coureurs.slack.com/
+* [Trello](https://trello.com/f2coureurs): [https://trello.com/f2coureurs](https://trello.com/f2coureurs)
+* [IntelliJ](https://www.jetbrains.com/student/)
+* [Slack](https://f2coureurs.slack.com/)
