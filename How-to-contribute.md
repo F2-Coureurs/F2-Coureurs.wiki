@@ -12,6 +12,7 @@ This process is explained in more detail [here](http://blog.scottlowe.org/2015/0
 
 ### General remarks
 * Keep your commits small
+* 
 * Write tests for your solutions
 * Run all the tests to assure nothing else was accidentally broken
 
