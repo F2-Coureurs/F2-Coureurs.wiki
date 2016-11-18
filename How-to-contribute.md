@@ -1,8 +1,11 @@
 ## Making changes
 1. Create a feature branch in which to place your changes.
+`git checkout -b [name-of-branch]`
 2. Make your changes to the new branch.
 3. Commit the changes to the branch. Make sure that the commit message is in the correct format. See below
+`git commit -m [commit-message]`
 4. Push your changes to a branch in your fork of the repository.
+`git push origin master`
 5. Submit a pull request to the repository in the F2 Coureurs organization.
 6. Ask someone to merge your pull request. Best way is to send a link of the pull request in the Slack GitHub channel.
 
@@ -12,7 +15,7 @@ This process is explained in more detail [here](http://blog.scottlowe.org/2015/0
 
 ### General remarks
 * Keep your commits small
-* 
+* Create a branch when working on an item (`git checkout -b [name-of-branch]`)
 * Write tests for your solutions
 * Run all the tests to assure nothing else was accidentally broken
 
