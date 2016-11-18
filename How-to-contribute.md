@@ -20,3 +20,8 @@ Commit messages should follow the guidelines explained [here](http://chris.beams
 
 Example: `[TASK ID] Create overview for the available drivers`.
 Sometimes more explanation is needed. This can be described in the body of the commit message.
+
+## Additional resources
+* [About pull requests](https://help.github.com/articles/about-pull-requests/)
+* [About collaborative development models](https://help.github.com/articles/about-collaborative-development-models/)
+* [GitHub Help](https://help.github.com/)
