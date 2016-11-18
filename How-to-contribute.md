@@ -1,4 +1,3 @@
-# How to contribute
 Please first read all git related stuff in the git wiki page ([https://github.com/F2-Coureurs/F2-Coureurs/wiki/Git](https://github.com/F2-Coureurs/F2-Coureurs/wiki/Git)).
 
 
