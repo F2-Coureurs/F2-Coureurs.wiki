@@ -14,6 +14,8 @@ Please first read all git related stuff in the git wiki page ([https://github.co
 
 ### General remarks
 * Keep your commits small
+* Write tests for your solutions
+* Run all the tests to assure nothing else was accidentally broken
 
 ### Commit message format
 Commit messages should follow the guidelines explained [here](http://chris.beams.io/posts/git-commit/).
