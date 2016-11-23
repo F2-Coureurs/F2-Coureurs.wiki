@@ -16,7 +16,7 @@ This process is explained in more detail [here](http://blog.scottlowe.org/2015/0
 ### General remarks
 * Keep your commits small
 * Create a branch when working on an item (`git checkout -b [name-of-branch]`)
-* Write tests for your solutions
+* **Write tests for your solutions**
 * Run all the tests to assure nothing else was accidentally broken
 
 ### Commit message format
