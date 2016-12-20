@@ -1,4 +1,3 @@
-## Race winning formula:
 The highest number of points decides the result of the race. The driver with the highest number of points wins the race and so on.
 
 Points are determined by:
